@@ -1,5 +1,5 @@
 {
-  "manifest_version": 53,
+  "manifest_version": 54,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -97,10 +97,10 @@
       "sha256": "be5900a1b28581ca5f3b2ec677301511ce7daf0ffa4bfe0112c9badc5c38b028"
     },
     "quotes_en": {
-      "url": "https://github.com/DMCode9/Assets/releases/download/QuotesEN-v2.0/quotes_en.bin",
-      "version": 2,
-      "size": "49.2 KB",
-      "sha256": "63a38518fbc61d6ecc2104ffd480db29cfeada1b4bce4c6742afbe1e53169b17"
+      "url": "https://github.com/DMCode9/Assets/releases/download/QuotesEN-v3.0/quotes_en.bin",
+      "version": 3,
+      "size": "54.5 KB",
+      "sha256": "9704725a4dc56db7aa48138c01ed0d784fc4097ae8ac3654731dad0d149d7a5c"
     },
     "sansimera_en": {
       "url": "https://github.com/DMCode9/Assets/releases/download/SanSimeraEN-v3.0/sansimera_en_encrypted.bin",
