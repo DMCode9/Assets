@@ -1,5 +1,5 @@
 {
-  "manifest_version": 52,
+  "manifest_version": 53,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -48,10 +48,10 @@
       "sha256": "8169d2ad0b76c3fe966eedc35eb10bf290bde6b61f7e648581821820e0e28681"
     },
     "quotes": {
-      "version": 3,
-      "size": "80.7 KB",
-      "url": "https://github.com/DMCode9/Assets/releases/download/Quotes-v3.0/quotes.bin",
-      "sha256": "4da364efe174dea5b654ec612894cf70d904a5ca74118bacbe42d43467ca72c3"
+      "version": 4,
+      "size": "79.8 KB",
+      "url": "https://github.com/DMCode9/Assets/releases/download/Quotes-v4.0/quotes.bin",
+      "sha256": "d9fc07f8ab424f5ea724fa0538dff152aa4e4ae274f6a95c47ce28e5ea872bc3"
     },
     "week_images": {
       "version": 3,
