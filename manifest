@@ -1,5 +1,5 @@
 {
-  "manifest_version": 55,
+  "manifest_version": 56,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -36,10 +36,10 @@
       "sha256": "2d8cb39fa712799f97f2e1ec0618943cf5c3d64d49b85f477cafd141034e366c"
     },
     "synaxario": {
-      "version": 10,
-      "size": "2.65 MB",
-      "url": "https://github.com/DMCode9/Assets/releases/download/Synaxario-v10.0/synaxari_gr.bin",
-      "sha256": "ed82fa94a0223f349c0b40e0ada04e8266402f2d0b923cd402d01de8524bff17"
+      "version": 11,
+      "size": "2.69 MB",
+      "url": "https://github.com/DMCode9/Assets/releases/download/Synaxario-v11.0/synaxari_gr.bin",
+      "sha256": "1c0b86deef60ae546916e7a7d7dd34efdf02dbc420d14d0feaae1a78157c5703"
     },
     "phones": {
       "version": 2,
