@@ -1,5 +1,5 @@
 {
-  "manifest_version": 56,
+  "manifest_version": 57,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -121,10 +121,10 @@
       "sha256": "308dd17184c38850943f50d94e3228184d36224c8d66a814f72d57fa320ea7d2"
     },
     "synaxario_en": {
-      "url": "https://github.com/DMCode9/Assets/releases/download/SynaxarioEN-v8.0/synaxari_en.bin",
-      "version": 8,
+      "url": "https://github.com/DMCode9/Assets/releases/download/SynaxarioEN-v9.0/synaxari_en.bin",
+      "version": 9,
       "size": "1.89 MB",
-      "sha256": "06a086099aa93ba809daef75edb9fbbc6cc89fe36ba03e705a3327ff1e954e26"
+      "sha256": "df4ff3cd647183e784e0b30900ebdf84c601e3d66c6c75591b5afb12bc7c4662"
     },
     "names_en": {
       "url": "https://github.com/DMCode9/Assets/releases/download/NamesEN-v2.0/names_en_encrypted.bin",
