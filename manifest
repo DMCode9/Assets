@@ -1,5 +1,5 @@
 {
-  "manifest_version": 65,
+  "manifest_version": 66,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -54,11 +54,11 @@
       "sha256": "d9fc07f8ab424f5ea724fa0538dff152aa4e4ae274f6a95c47ce28e5ea872bc3"
     },
     "week_images": {
-      "version": 3,
-      "size": "2.60 MB",
+      "version": 4,
+      "size": "3.00 MB",
       "is_zip": true,
-      "url": "https://github.com/DMCode9/Assets/releases/download/WeekImages-v3.0/week_images_encrypted.bin",
-      "sha256": "4459f04143841be48da17388fb5fe432ac41a1cba4cd78db7a5851dbf1e41763"
+      "url": "https://github.com/DMCode9/Assets/releases/download/WeekImages-v4.0/week_images_encrypted.bin",
+      "sha256": "9188acfc54781878151735087ec1a4ea446e8eef7c777a4b18a161aeece71c8d"
     },
     "wishes": {
       "version": 3,
