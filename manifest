@@ -1,5 +1,5 @@
 {
-  "manifest_version": 67,
+  "manifest_version": 68,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -115,10 +115,10 @@
       "sha256": "68c755da2aa485f8bd4a89555b0b05d14774a36a6a20120ab18b4f1666e0a937"
     },
     "anagnosmata_en": {
-      "url": "https://github.com/DMCode9/Assets/releases/download/AnagnosmataEN-v3.0/anagnosmata_en.bin",
-      "version": 3,
+      "url": "https://github.com/DMCode9/Assets/releases/download/AnagnosmataEN-v4.0/anagnosmata_en.bin",
+      "version": 4,
       "size": "782.4 KB",
-      "sha256": "308dd17184c38850943f50d94e3228184d36224c8d66a814f72d57fa320ea7d2"
+      "sha256": "21b935d678aa310aa9b9064e50453c5377a6f3acf48bf668d74d9c0c5b4278b5"
     },
     "synaxario_en": {
       "url": "https://github.com/DMCode9/Assets/releases/download/SynaxarioEN-v12.0/synaxari_en.bin",
