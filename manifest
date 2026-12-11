@@ -1,5 +1,5 @@
 {
-  "manifest_version": 66,
+  "manifest_version": 67,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -14,19 +14,19 @@
       "sha256": "7742fbd12be7e8e4ce0c3ba6ca4dd53df75e11fed877ac6fa638397675fdf2b1"
     },
     "anagnosmata": {
-      "version": 5,
+      "version": 6,
       "size": "1.68 MB",
       "files": [
         {
           "name": "anagnosmata.bin",
-          "url": "https://github.com/DMCode9/Assets/releases/download/Anagnosmata-v5.0/anagnosmata.bin"
+          "url": "https://github.com/DMCode9/Assets/releases/download/Anagnosmata-v6.0/anagnosmata.bin"
         },
         {
           "name": "calendarium.bin",
-          "url": "https://github.com/DMCode9/Assets/releases/download/Anagnosmata-v1.0/calendarium.bin"
+          "url": "https://github.com/DMCode9/Assets/releases/download/Anagnosmata-v6.0/calendarium.bin"
         }
       ],
-      "sha256": "5c4c2cc43a25dc8b7cf741593adbc2a23fcfa02f336ee3b144526286ec7992cc"
+      "sha256": "fc8e4f4c94bf048a6381db0ee8396fcebf4fe217a4a1b3a5192ddac8bb78012a"
     },
     "saints_images": {
       "version": 4,
