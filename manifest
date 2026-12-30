@@ -1,5 +1,5 @@
 {
-  "manifest_version": 74,
+  "manifest_version": 75,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -29,11 +29,11 @@
       "sha256": "fc8e4f4c94bf048a6381db0ee8396fcebf4fe217a4a1b3a5192ddac8bb78012a"
     },
     "saints_images": {
-      "version": 4,
-      "size": "130.05 MB",
+      "version": 5,
+      "size": "149.56 MB",
       "is_zip": true,
-      "url": "https://github.com/DMCode9/Assets/releases/download/SaintsImages-v4.0/saints_images.zip",
-      "sha256": "e6621e44bd7d7ac244fb1266343d9681cb3942c9c3b3c170521fa39fd058102d"
+      "url": "https://github.com/DMCode9/Assets/releases/download/SaintsImages-v5.0/saints_images.zip",
+      "sha256": "7b4eb6a261e5b78863ee4a0e8cc637043f0ef6189b39823fc98b6d75c2901712"
     },
     "synaxario": {
       "version": 14,
