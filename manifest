@@ -1,5 +1,5 @@
 {
-  "manifest_version": 76,
+  "manifest_version": 77,
   "assets": {
     "pagkosmies": {
       "version": 9,
@@ -127,10 +127,10 @@
       "sha256": "c91175bc1452f550a447431d244cd4568b5d51d6d8832108b5161c724fd35f07"
     },
     "names_en": {
-      "url": "https://github.com/DMCode9/Assets/releases/download/NamesEN-v6.0/names_en_encrypted.bin",
-      "version": 6,
-      "size": "90.5 KB",
-      "sha256": "7d83c89d450a81d0dafab2a4459ed3b4bb3bd14bebe689423339184ce55f7935"
+      "url": "https://github.com/DMCode9/Assets/releases/download/NamesEN-v7.0/names_en_encrypted.bin",
+      "version": 7,
+      "size": "93.1 KB",
+      "sha256": "33696e54d006b4f53ce008b588f75e5039d4ba92435114d76c28a835e7ec8e58"
     }
   }
 }
